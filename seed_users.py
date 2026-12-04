@@ -1,5 +1,3 @@
-"""Demo accounts: an administrator and three students (linked to students 1–3)."""
-
 from sqlalchemy import text
 
 from db import SessionLocal

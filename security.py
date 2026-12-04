@@ -1,5 +1,3 @@
-"""Passwords and tokens: no HTTP, only cryptography."""
-
 from datetime import datetime, timedelta, timezone
 
 import jwt
@@ -26,7 +24,6 @@ def create_access_token(user_id: int) -> str:
 
 
 def read_access_token(token: str) -> int:
-    """Returns the user id or raises jwt.InvalidTokenError."""
     claims = jwt.decode(
         token,
         settings.secret_key,

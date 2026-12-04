@@ -1,5 +1,3 @@
-"""Login and permission checks: FastAPI dependencies and the /auth/login route."""
-
 from typing import Annotated
 
 import jwt
